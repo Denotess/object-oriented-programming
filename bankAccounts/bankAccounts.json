@@ -1,0 +1,10 @@
+{
+    "Benjamin": {
+        "owner": "Benjamin",
+        "balance": 50
+    },
+    "Alex": {
+        "owner": "Alex",
+        "balance": 1900
+    }
+}
